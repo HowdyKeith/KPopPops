@@ -1,0 +1,24 @@
+2025-11-08 10:03:07 [LOAD] State loaded successfully.
+2025-11-08 10:03:07 [REST] Server started on port 52199
+2025-11-08 10:03:39 [TICKER-ERROR] Cannot find an overload for "op_Subtraction" and the argument count: "2".
+2025-11-08 10:03:44 [TICKER-ERROR] Cannot find an overload for "op_Subtraction" and the argument count: "2".
+2025-11-08 10:03:49 [TICKER-ERROR] Cannot find an overload for "op_Subtraction" and the argument count: "2".
+2025-11-08 10:03:54 [TICKER-ERROR] Cannot find an overload for "op_Subtraction" and the argument count: "2".
+2025-11-08 10:03:59 [TICKER-ERROR] Cannot find an overload for "op_Subtraction" and the argument count: "2".
+2025-11-08 10:04:04 [TICKER-ERROR] Cannot find an overload for "op_Subtraction" and the argument count: "2".
+2025-11-08 10:04:09 [TICKER-ERROR] Cannot find an overload for "op_Subtraction" and the argument count: "2".
+2025-11-08 11:23:29 [LOAD] State loaded successfully.
+2025-11-08 11:23:29 [REST] Server started on port 52199
+2025-11-08 11:23:52 [LOAD] State loaded successfully.
+2025-11-08 11:23:52 [REST] Server started on port 52199
+2025-11-08 11:23:58 [TICKER-ERROR] Cannot find an overload for "op_Subtraction" and the argument count: "2".
+2025-11-08 11:24:03 [TICKER-ERROR] Cannot find an overload for "op_Subtraction" and the argument count: "2".
+2025-11-08 11:24:08 [TICKER-ERROR] Cannot find an overload for "op_Subtraction" and the argument count: "2".
+2025-11-08 11:24:13 [TICKER-ERROR] Cannot find an overload for "op_Subtraction" and the argument count: "2".
+2025-11-08 11:24:18 [TICKER-ERROR] Cannot find an overload for "op_Subtraction" and the argument count: "2".
+2025-11-08 13:20:16 [LOAD] State loaded successfully.
+2025-11-08 13:20:16 [ENV-IMPORT-ERROR] The running command stopped because the preference variable "ErrorActionPreference" or common parameter is set to Stop: At C:\Users\howdy\OneDrive\KPopPops\KPopTMousseEnvirons.psm1:243 char:63
++ …            Write-EnvironsLog "Failed to apply environment to $id: $_"
++                                                                ~~~~
+Variable reference is not valid. ':' was not followed by a valid variable name character. Consider using ${} to delimit the name.
+2025-11-08 13:20:16 [REST] Server started on port 52199

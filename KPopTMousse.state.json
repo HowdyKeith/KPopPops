@@ -1,0 +1,24 @@
+﻿{
+    "M1":  {
+               "Hunger":  10,
+               "TickerMode":  "Pulse",
+               "Energy":  92,
+               "LastActivity":  {
+                                    "value":  "\/Date(1762572402804)\/",
+                                    "DisplayHint":  2,
+                                    "DateTime":  "Friday, November 7, 2025 10:26:42 PM"
+                                },
+               "Mood":  "Happy"
+           },
+    "M2":  {
+               "Hunger":  15,
+               "TickerMode":  "Pulse",
+               "Energy":  90,
+               "LastActivity":  {
+                                    "value":  "\/Date(1762572402804)\/",
+                                    "DisplayHint":  2,
+                                    "DateTime":  "Friday, November 7, 2025 10:26:42 PM"
+                                },
+               "Mood":  "Happy"
+           }
+}
